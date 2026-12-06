@@ -1,38 +1,36 @@
 ---
-title: "Mirindi Kabangu"
-subtitle: Medical student
-image: "../img/grad.jpg"
-about:
-  template: trestles
-  image-width: 20em
-  id: hero-heading
-  links:
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com/in/mirindikabangu
-    - icon: github
-      text: Github
-      href: https://github.com/mkabangu
-    - icon: google
-      text: Google Scholar
-      href: https://scholar.google.com/citations?user=qciLZHQAAAAJ&hl=en
-    - icon: envelope
-      text: Contact Me
-      href: mailto:mkabangu@iu.edu
+title: "About"
+description: "Background, education, and academic interests of Mirindi Kabangu."
 ---
 
-Mirindi Kabangu is a Medical Student at Indiana University School of Medicine. When not crying over books, Mirindi enjoys long road trips to obscure places.
+::: {.about-lead}
+I am a Diagnostic Radiology resident at the **University of Iowa**, with interests in neuroradiology, image-guided care, clinical research, and medical education.
+:::
+
+My work is driven by a simple question: how can we use the tools and knowledge available to us to make care better for patients, while making the path into medicine more accessible for the people coming behind us?
+
+## Areas of interest
+
+- **Diagnostic imaging:** the role of imaging in clinical decision-making, particularly in neurologic disease and acute care.
+- **Clinical research and data science:** using thoughtful study design, reproducible analysis, and clear visualization to answer practical clinical questions.
+- **Medical education:** helping students build confidence with imaging, research methods, and the technical skills that support academic medicine.
+- **Health equity and service:** supporting a more inclusive learning environment and improving access to opportunity in medicine.
 
 ## Education
 
-Indiana University, Indianapolis | Indianapolis, IN
-M.D. | Aug 2022 - May 2026
+**University of Iowa**  
+Diagnostic Radiology Residency | 2026–present
 
-University of Kentucky | Lexington, KY
-B.S. in Biology | Aug 2017 - May 2021
+**Indiana University School of Medicine**  
+Doctor of Medicine | 2022–2026
 
-## Experience
+**University of Kentucky**  
+Bachelor of Science in Biology | 2017–2021
 
-Whatever analytics | Head Data Scientist | April 2018 - present
+## Beyond the hospital
 
-- 
+I value mentorship, community, and the relationships that make demanding work feel meaningful. Outside of medicine, I enjoy road trips, exploring new places, and finding good food along the way.
+
+## Connect
+
+You can find my research and presentations on this site, or connect with me through [LinkedIn](https://www.linkedin.com/in/mirindikabangu/), [Google Scholar](https://scholar.google.com/citations?user=fh8boPMAAAAJ&hl=en&oi=ao), or [GitHub](https://github.com/MKabangu).
