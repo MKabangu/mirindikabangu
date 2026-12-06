@@ -1,26 +1,44 @@
 project:
   type: website
   output-dir: docs
-  
+
 website:
   title: "Mirindi Kabangu"
-  
+  description: "Mirindi Kabangu | Diagnostic Radiology, research, and medical education"
+  site-url: "https://mkabangu.github.io/mirindikabangu/"
   navbar:
+    background: "#1F3A4D"
+    foreground: "#F4F1EC"
+    title: "Mirindi Kabangu"
     left:
-      - text: Projects
+      - text: About
+        href: about/index.qmd
+      - text: Research
         href: projects/index.qmd
-      - text: Talks
+      - text: Talks & Teaching
         href: talks/index.qmd
-      - text: CV
-    
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/mirindikabangu/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/MKabangu
+        aria-label: GitHub
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=fh8boPMAAAAJ&hl=en&oi=ao
+        aria-label: Google Scholar
   page-footer:
-    left: "&copy; Copyright 2025, Mirindi Kabangu<br>"
+    left: "© 2026 Mirindi Kabangu"
     right: "Built with [Quarto](https://quarto.org/)"
 
 format:
   html:
-    theme: cosmo
-    toc: true
+    theme: [cosmo, styles.css]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header:
+      text: |
+        <meta name="theme-color" content="#1F3A4D">
 
 editor: source
-
