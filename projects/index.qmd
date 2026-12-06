@@ -1,5 +1,6 @@
 ---
-title: Projects
+title: Research & Projects
+description: Selected research projects, academic work, and resources.
 listing:
   contents: projects.yml
   type: grid
@@ -9,9 +10,10 @@ listing:
   sort-ui: false
   filter-ui: false
   fields: [image, date, title, categories, description]
-  field-display-names: 
+  field-display-names:
     title: "Project"
-    categories: "Skills"
+    categories: "Topics"
 page-layout: full
 ---
 
+A selection of research projects and educational resources. This page will continue to grow as projects develop.
