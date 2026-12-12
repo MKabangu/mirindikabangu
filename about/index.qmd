@@ -1,6 +1,6 @@
 ---
 title: "Mirindi Kabangu"
-subtitle: Medical student
+subtitle: Diagnostic Radiology Resident, PGY-1
 image: "../img/grad.jpg"
 about:
   template: trestles
@@ -15,13 +15,13 @@ about:
       href: https://github.com/mkabangu
     - icon: google
       text: Google Scholar
-      href: https://scholar.google.com/citations?user=qciLZHQAAAAJ&hl=en
+      href: https://scholar.google.com/citations?user=fh8boPMAAAAJ&hl=en
     - icon: envelope
       text: Contact Me
-      href: mailto:mkabangu@iu.edu
+      href: mailto:mkabangu@uiowa.edu
 ---
 
-Mirindi Kabangu is a Medical Student at Indiana University School of Medicine. When not crying over books, Mirindi enjoys long road trips to obscure places.
+Mirindi Kabangu is a diagnostic radiology resident at the University of Iowa. When not crying over books, Mirindi enjoys long road trips to obscure places.
 
 ## Education
 
