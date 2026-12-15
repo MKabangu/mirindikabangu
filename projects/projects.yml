@@ -15,3 +15,23 @@
     This project attempts to summarize the entirety of IR research with flipbooks of infographics.
   categories: [Slides, Poster]
   date: 2026-01-01
+
+- title: "Night Float: PGY-1 On-Call Simulator"
+  path: https://mkabangu.github.io/night-float/
+  image: images/night-float.png
+  description: >
+    A browser game about covering the floor overnight as an intern. Answer pages,
+    check the chart, examine patients, and manage fatigue. All patients are
+    fictional. For teaching only, not for clinical decisions.
+  categories: [Code, Game, Education]
+  date: 2026-12-14
+
+- title: "HotRead: Morning Hot Seat Rounds"
+  path: https://mkabangu.github.io/hot-read/
+  image: images/hot-read.png
+  description: >
+    A shared image viewer for radiology morning rounds. Residents join with a code
+    and read unknown cases together. Built on AtTheViewBox. For teaching only, not
+    for clinical decisions.
+  categories: [Code, Radiology, Education]
+  date: 2026-12-12
