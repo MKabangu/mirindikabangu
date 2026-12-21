@@ -35,3 +35,13 @@
     for clinical decisions.
   categories: [Code, Radiology, Education]
   date: 2026-12-12
+
+- title: "Two View: Fracture and X-ray View Trainer"
+  path: https://mkabangu.github.io/two-view/
+  image: images/two-view.jpg
+  description: >
+    A 3D trainer for X-ray positioning and fractures. Pick a view, see how the
+    patient and beam line up, and compare the simulated X-ray. Starts with the
+    shoulder. For teaching only, not for clinical decisions.
+  categories: [Code, Radiology, Education]
+  date: 2026-12-20
