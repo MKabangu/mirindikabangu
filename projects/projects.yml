@@ -45,3 +45,14 @@
     shoulder. For teaching only, not for clinical decisions.
   categories: [Code, Radiology, Education]
   date: 2026-12-20
+
+- title: "Report Coaching: Write for the Reader"
+  path: https://mkabangu.github.io/report-coaching/
+  image: images/report-coaching.png
+  description: >
+    Practice writing radiology reports that other doctors and patients can act on.
+    Decode the question, write the impression first, and see what each reader
+    would miss. Five single-image cases. For teaching only, not for clinical
+    decisions.
+  categories: [Code, Radiology, Education]
+  date: 2026-12-27
